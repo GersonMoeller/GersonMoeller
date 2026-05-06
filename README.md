@@ -1,74 +1,105 @@
-# 👋 Olá, eu sou o Gerson Moeller
+# Hi, I'm Gerson Moeller
 
-💻 **Desenvolvedor Python/Node Pleno** | 🚀 Experiência em **Docker, DevOps, APIs, Bancos de Dados, React/TypeScript**
-🔧 Trabalho também com **ESP32, automações, ETL e integrações IoT**
-📍 Brasil
+Software Engineer focused on backend, full-stack systems, industrial data flows, and practical automation.
 
----
+I work mainly with Python, Node.js, TypeScript, PostgreSQL, Docker, and React, and I also build solutions involving IoT, ETL, and system integrations.
 
-## 🚀 Sobre mim
-
-Sou desenvolvedor com experiência em projetos reais envolvendo:
-
-* Python (Pandas, FastAPI, Openpyxl)
-* DevOps (Docker, Linux, CI/CD)
-* Node.js/Express e React/TypeScript
-* PostgreSQL, Sequelize, Prisma
-* IoT com ESP32, UART/SPI, XBee
-* Automação de planilhas e ETL
-
-Atualmente cursando **Engenharia de Software**.
+Based in Brazil.
 
 ---
 
-## 🧩 Principais Projetos
+## About Me
 
-### 🔹 **Task Dashboard – Sistema completo**
+I build software for real-world operational problems, especially where backend logic, integrations, automation, and data processing need to work together.
 
-React + Node + JWT + Docker + PostgreSQL
-Gerenciamento de tarefas com gráficos, DataTables, login e autorização.
+My experience includes:
 
-🔗 *(repositório em breve)*
+- Backend development with Python and Node.js
+- Full-stack applications with React and TypeScript
+- APIs, authentication, and database design
+- Docker, Linux, CI/CD, and deployment workflows
+- ETL pipelines and spreadsheet automation
+- IoT and industrial integrations with ESP32, UART/SPI, and messaging flows
 
----
-
-### 🔹 **API FastAPI Completa**
-
-CRUD com autenticação, documentação (Swagger), ORM e Docker.
-
-🔗 *(repositório em breve)*
+I am currently studying Software Engineering.
 
 ---
 
-### 🔹 **ETL com Python**
+## Featured Projects
 
-Pipeline completo com Pandas, tratamento de dados, relatórios e automações.
+### Industrial Data Platform
+An event-driven platform designed to simulate shop-floor events and validate business logic in a controlled environment when direct factory-floor access is limited.
 
-🔗 *(repositório em breve)*
+Stack:
+Node.js, TypeScript, MQTT, PostgreSQL, Prisma, React, Docker, GitHub Actions
+
+Highlights:
+- simulated industrial event ingestion
+- duplicate-read validation
+- KPI calculation and time-series aggregation
+- real-time dashboard
+- CI, backend tests, and production-ready frontend container
+
+[View repository](https://github.com/GersonMoeller/industrial-data-platform)
 
 ---
 
-## 🛠️ Tecnologias
+### Task Dashboard
+A full-stack task management system with authentication, charts, and Dockerized deployment.
 
-**Linguagens:**
+Stack:
+React, Node.js, JWT, PostgreSQL, Docker
+
+[Repository coming soon](#)
+
+---
+
+### FastAPI Backend
+A complete API project with CRUD operations, authentication, Swagger documentation, ORM integration, and Docker support.
+
+Stack:
+Python, FastAPI, PostgreSQL, Docker
+
+[Repository coming soon](#)
+
+---
+
+### Python ETL Pipeline
+A data processing and reporting pipeline focused on transformation, automation, and operational efficiency.
+
+Stack:
+Python, Pandas, Openpyxl
+
+[Repository coming soon](#)
+
+---
+
+## Tech Stack
+
+Languages:
 Python, JavaScript, TypeScript, SQL, C/C++, MicroPython
 
-**Frameworks:**
-FastAPI, React, Express, Flask
+Backend:
+FastAPI, Node.js, Express, Flask
 
-**Ferramentas:**
-Docker, Git, Linux, Nginx, Gunicorn
+Frontend:
+React, TypeScript
 
-**Bancos:**
-PostgreSQL, SQLite
+Data:
+PostgreSQL, SQLite, Prisma, Sequelize, Pandas
+
+Tools:
+Docker, Git, Linux, Nginx, GitHub Actions
+
+IoT / Automation:
+ESP32, UART, SPI, XBee, ETL, spreadsheet automation
 
 ---
 
-## 📫 Contato
+## Contact
 
-📩 **Email:** [gerson.moeller@hotmail.com](mailto:gerson.moeller@hotmail.com)
-🔗 **LinkedIn:** linkedin.com/in/gersonmoeller
+Email:
+[gerson.moeller@hotmail.com](mailto:gerson.moeller@hotmail.com)
 
----
-
-Obrigado por visitar meu perfil! 😄
+LinkedIn:
+[linkedin.com/in/gersonmoeller](https://linkedin.com/in/gersonmoeller)
