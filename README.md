@@ -44,36 +44,6 @@ Highlights:
 
 ---
 
-### Task Dashboard
-A full-stack task management system with authentication, charts, and Dockerized deployment.
-
-Stack:
-React, Node.js, JWT, PostgreSQL, Docker
-
-[Repository coming soon](#)
-
----
-
-### FastAPI Backend
-A complete API project with CRUD operations, authentication, Swagger documentation, ORM integration, and Docker support.
-
-Stack:
-Python, FastAPI, PostgreSQL, Docker
-
-[Repository coming soon](#)
-
----
-
-### Python ETL Pipeline
-A data processing and reporting pipeline focused on transformation, automation, and operational efficiency.
-
-Stack:
-Python, Pandas, Openpyxl
-
-[Repository coming soon](#)
-
----
-
 ## Tech Stack
 
 Languages:
